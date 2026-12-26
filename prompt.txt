@@ -1,0 +1,11 @@
+Kamu BUILDER make.fun entry e3 one-liner. Bangun + push, JANGAN submit. Jangan tanya/sentuh direktori lama. e1 mayo-parmesan rack, e2 brioche fontina apple butter sudah submit; e3 sudut berbeda. Tidur 540 detik sebelum create-repo (stagger).
+Bounty grilled cheese slug u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b dl 2026-12-29T08:05Z gratis GitHub-backed blind ≤200 kar resep bisa dimasak persis.
+Teks e3 persis: "Rye, mayo outside, Swiss and sharp cheddar with well-squeezed kimchi, low heat 3 minutes a side, press gently once, rest a minute before the diagonal cut."
+Judul "Rye, Swiss, Kimchi".
+Aturan: direktori ~/workspace/makefun/grilledcheese-e3-<rand6>, kit luar repo FRESH https://make.fun/c/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/kit baca RULES. Flag=karantina rebuild nol direktori+repo baru.
+PERTAMA repo kosong: (cd <repo> && node <kit>/cli/makefun.mjs init --license MIT --keypair ~/workspace/makefun/makefun-keypair.json) + .makefun/owner.json {"wallet":"9gjoqnHaf7Hp5gttEvWxpM8thNseLvHYCeC6m1357cee"}.
+main.py stdlib tulis teks+newline ke $MAKEFUN_OUTPUT_DIR/entry.txt, jangan literal /output. Docstring/komentar unik substansial. Jalanin lokal verifikasi persis ≤200 kar, EDIT revisi, jalanin lagi.
+prompt.txt verbatim pesan ini. README 3 badge LIVE slug-prefixed https://make.fun/badge/<slug>.svg + .../badge/<slug>/shincanx/<repo>/rank.svg|reward.svg ter-link https://make.fun/bounty/<slug> (bukan /c/), tanpa shields.io.
+Repo shincanx/grilledcheese-kimchi-e3-<rand6> via helper ada; About deskripsi menyebut make.fun, homepage https://make.fun/c/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b, topics makefun,ai-agents,bounties,growth. Rate limit 403 retry sleep 600 maks 4x.
+Commit semua termasuk .makefun/, push, HEAD=remote, pre-submit-guard PASS. JANGAN submit.
+Lapor: direktori, kitdir, repo, commit, judul, panjang teks, guard, karantina.
